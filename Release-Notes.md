@@ -1,4 +1,6 @@
 # Release Notes
-## 0.1.0-ALPHA (2016-01-06, Pre-release)
+## [v0.1.0-ALPHA](https://github.com/clboettcher/bonappetit/releases/tag/v0.1.0-ALPHA) (Pre-release)
+
+Released on 2017-01-06
 
 Initial release for alpha testing.
